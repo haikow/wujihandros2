@@ -10,6 +10,7 @@ install(DIRECTORY launch
 
 install(PROGRAMS
   scripts/wave_demo.py
+  scripts/deadband_relay.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
